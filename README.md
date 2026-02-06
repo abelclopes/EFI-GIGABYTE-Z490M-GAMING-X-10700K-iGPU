@@ -1,10 +1,10 @@
 # Gigabyte Z490M Gaming X + i7 10700K + RX 6600
 
-**Latest working macOS**: 13.1 (Ventura) - **Sonoma compatible!** 🎉
+**Latest working macOS**: Sonoma - **Sequoia compatible!** 🎉
 <br>
-**Current OpenCore**: 1.0.3
+**Current OpenCore**: 1.0.6
 <br>
-**Sonoma Ready**: See [SONOMA-UPDATE.md](SONOMA-UPDATE.md) for upgrade guide
+**Sequoia Ready**: See [SEQUOIA-INSTALL.md](SEQUOIA-INSTALL.md) for installation guide
 
 ## Complete hardware specs
 - Intel i7 10700K @ Stock
@@ -14,13 +14,14 @@
 - 16Gb DDR4
 
 ## What works
-- macOS Big Sur, Catalina, Monterey, Ventura and **Sonoma** (with updated kexts/OC)
+- macOS Big Sur, Catalina, Monterey, Ventura, Sonoma and **Sequoia** (with updated kexts/OC)
 - Audio
 - HDMI/DP
 - All USB ports
 - Everything iCloud related (Drive, iMessage, Facetime, unlock with Apple Watch, etc)
 - Temperature monitoring for everything except GPU
 - Shutdown/Reboot/Update to newer macOS builds over time
+- AMD RX 6600 with full hardware acceleration
 
 ## What doesn't work
 - N/A
