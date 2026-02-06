@@ -708,13 +708,13 @@
                 <key>AdviseFeatures</key>
                 <false/>
                 <key>MLB</key>
-                <string>AAAAAAAAAAAAAAAAA</string>
+                <string>C020084014NPHC1A8</string>
                 <key>MaxBIOSVersion</key>
                 <false/>
                 <key>ProcessorType</key>
                 <integer>0</integer>
                 <key>ROM</key>
-                <data>qqqqqqqq</data>
+                <data>rr3Dlf4d</data>
                 <key>SpoofVendor</key>
                 <true/>
                 <key>SystemMemoryStatus</key>
@@ -722,9 +722,9 @@
                 <key>SystemProductName</key>
                 <string>iMac20,1</string>
                 <key>SystemSerialNumber</key>
-                <string>AAAAAAAAAAAA</string>
+                <string>C02C95Y7PN5T</string>
                 <key>SystemUUID</key>
-                <string>AAAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA</string>
+                <string>4892A0E1-5374-4DF7-A854-F04273ADDF79</string>
             </dict>
             <key>UpdateDataHub</key>
             <true/>
