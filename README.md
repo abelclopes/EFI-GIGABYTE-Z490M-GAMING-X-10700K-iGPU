@@ -1,15 +1,16 @@
-# Gigabyte Z490M Gaming X + i7 10700K + iGPU
+# Gigabyte Z490M Gaming X + i7 10700K + RX 6600
 
 **Latest working macOS**: 13.1 (Ventura) - **Sonoma compatible!** 🎉
 <br>
-**Current OpenCore**: 0.8.8
+**Current OpenCore**: 1.0.3
 <br>
 **Sonoma Ready**: See [SONOMA-UPDATE.md](SONOMA-UPDATE.md) for upgrade guide
 
 ## Complete hardware specs
 - Intel i7 10700K @ Stock
 - Gigabyte Z490M Gaming X
-- iGPU UHD 630
+- AMD Radeon RX 6600 (dGPU)
+- iGPU UHD 630 (disabled/headless mode)
 - 16Gb DDR4
 
 ## What works
