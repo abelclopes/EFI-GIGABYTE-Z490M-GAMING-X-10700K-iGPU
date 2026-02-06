@@ -1,8 +1,10 @@
 # Gigabyte Z490M Gaming X + i7 10700K + iGPU
 
-**Latest working macOS**: 13.1
+**Latest working macOS**: 13.1 (Ventura) - **Sonoma compatible!** 🎉
 <br>
 **Current OpenCore**: 0.8.8
+<br>
+**Sonoma Ready**: See [SONOMA-UPDATE.md](SONOMA-UPDATE.md) for upgrade guide
 
 ## Complete hardware specs
 - Intel i7 10700K @ Stock
@@ -11,7 +13,7 @@
 - 16Gb DDR4
 
 ## What works
-- macOS Big Sur, macOS Catalina and macOS Monterey, Ventura
+- macOS Big Sur, Catalina, Monterey, Ventura and **Sonoma** (with updated kexts/OC)
 - Audio
 - HDMI/DP
 - All USB ports
